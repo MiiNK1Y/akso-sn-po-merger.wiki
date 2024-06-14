@@ -7,7 +7,6 @@
     Bind data from two parallel cells and paste the bound data to the counterpart in a newer sheet.
 </div>
 
-
 ## The problem AKSOSPM is made to solve
 
 The system at my previous job did not have a function to bind a PO-number to new products we would receive at our storage facility.
@@ -20,6 +19,48 @@ So, while thinking of a solution, I found that one could interact with an .xlsx 
 After multiple iterations, and working in ConfigParser to the mix, I was left with the program we see here today. Compiled to executables, ready for use with both Windows or Unix / Linux.
 
 TL;DR: We had no implementation to link serial numbers with PO numbers.
+
+## Installing dependencies
+
+Want to work with the script trough Python? You are going to need Openpyxl.<br>
+Install Openpyxl with PiP:
+
+```bash
+~ $ pip install openpyxl
+```
+
+Or using the 'requirements.txt' file:
+
+```bash
+~ $ pip install -r requirements.txt
+```
+
+## Running the script
+
+<li>Through Python, with Openpyxl installed:</li>
+
+```bash
+~ $ python3 akso-sn-po-merger.py
+```
+Or, if you have given the script execution rights with ```chmod +x akso-sn-po-merger.py``` in MacOS / Linux:
+
+```bash
+~ $ ./akso-sn-po-merger.py
+```
+
+<li>Using the compiled version for MacOS or Linux, while in a terminal:</li>
+
+```bash
+~ $ ./akso-sn-po-merger
+```
+
+<li>Using the compiled version for Windows, in CMD or Powershell:</li>
+
+```batch
+~ $ .\akso-sn-po-merger.exe
+```
+
+Or just double click the <strong>'akso-sn-po-merger.exe'</strong>...
 
 ## How the program goes about
 
